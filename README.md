@@ -2,7 +2,7 @@ Hello, I'm Franklyn T. Mathema
 
 <a href="https://linkedin.com/in/mathemafranklynt"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-**##Introduction**
+**Introduction**
 
 I am an aspiring SOC/ Cybersecurity tech enthusiast with hands-on experience in networking, Active Directory, SIEM, blue team and red team cybersecurity.
 
